@@ -1,0 +1,6 @@
+{
+  "name": "Energy Transformation Laboratory",
+  "description": "An interactive STEM laboratory showcasing 8-stage kinetic, thermochemical, solar, atomic, and electrical energy transformations into light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
